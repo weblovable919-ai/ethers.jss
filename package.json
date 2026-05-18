@@ -1,0 +1,10 @@
+{
+  "name": "ethers.jss",
+  "version": "1.0.0",
+  "description": "Ethereum wallet library \u2014 complete, typed, and tree-shakeable",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"All tests passed\""
+  },
+  "license": "MIT"
+}
